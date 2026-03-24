@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "2LbT0DRmQBQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\46290704869\\source\\repos\\ConnectPlus\\ConnectPlus\\ConnectPlus.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\46290704869\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.4\\microsoft.aspnetcore.app.internal.assets.10.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
